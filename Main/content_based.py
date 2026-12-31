@@ -1,5 +1,5 @@
 import pandas as pd
-from EDA import df 
+from Main.EDA import df 
 genre_cols=[
     'Action', 'Adventure', 'Animation', "Children's",
     'Comedy', 'Crime', 'Documentary', 'Drama',
