@@ -4,8 +4,8 @@ from fastapi import FastAPI, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from hybrid_model import recommend_movies
-from content_based import movies
+from Main.hybrid_model import recommend_movies
+from Main.content_based import movies
 
 app = FastAPI(title="Movie Recommendation System")
 
