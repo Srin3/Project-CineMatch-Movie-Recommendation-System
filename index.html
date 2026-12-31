@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CineMatch | Movie Recommendations</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">▶</span> CineMatch</a>
+        <a class="api-link" href="/docs">API docs ↗</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Find your next<br><span>favorite movie.</span></h1>
+            <p>Search for a movie you like to discover similar titles based on genres and user ratings.</p>
+
+            <form id="search-form">
+                <div class="field movie-field">
+                    <label for="title">Movie title</label>
+                    <input type="search" id="title" list="movie-titles" placeholder="e.g. Toy Story" autocomplete="off" required>
+                    <datalist id="movie-titles"></datalist>
+                </div>
+                <div class="field count-field">
+                    <label for="top-n">Results</label>
+                    <select id="top-n">
+                        <option value="5">5</option>
+                        <option value="10" selected>10</option>
+                        <option value="15">15</option>
+                        <option value="20">20</option>
+                    </select>
+                </div>
+                <button id="search-button" type="submit">Find movies <span aria-hidden="true">→</span></button>
+            </form>
+            <p id="catalog-status" class="hint"></p>
+        </section>
+
+        <section class="results" aria-labelledby="results-heading">
+            <div class="results-header">
+                <h2 id="results-heading">Recommendations</h2>
+                <span id="result-count"></span>
+            </div>
+            <div id="status" class="status" role="status" aria-live="polite">Enter a movie title to get started.</div>
+            <div id="movie-results" class="movie-grid"></div>
+        </section>
+    </main>
+    <footer>Hybrid movie recommendation system · SVD, KNN and cosine similarity</footer>
+</body>
+</html>
