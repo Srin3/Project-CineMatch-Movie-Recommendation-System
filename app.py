@@ -9,7 +9,7 @@ from Main.content_based import movies
 
 app = FastAPI(title="Movie Recommendation System")
 
-frontend = Path(__file__).resolve().parent / "frontend"
+frontend = Path(__file__).resolve().parent / "Frontend"
 app.mount("/static", StaticFiles(directory=frontend), name="static")
 
 @app.get("/")
