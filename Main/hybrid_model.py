@@ -1,7 +1,7 @@
 import numpy as np
-from content_based import movies,content_similarity
+from Main.content_based import movies,content_similarity
 
-from collab_based import knn,x_collab
+from Main.collab_based import knn,x_collab
 
 def recommend_movies(title,top_n=10):
     matches=movies[movies['title_name'].str.strip().str.lower()==title.strip().lower()]
